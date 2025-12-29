@@ -1,0 +1,8 @@
+spring:
+  cloud:
+    gateway:
+      routes:
+        - id: keynote
+          uri: lb://KEYNOTE-SERVICE
+          predicates:
+            - Path=/api/keynotes/**
